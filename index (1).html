@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BABcaythue.com — Cày Thuê Blox Fruits Uy Tín & Tốc Độ</title>
+  <meta name="description" content="BABcaythue.com - Dịch vụ cày thuê Blox Fruits uy tín, bảo mật, giá rẻ: Level, Beli, Fragments, Race V4, Draco, Leviathan, Melee, Weapon, Fruit Awakening & Bounty." />
+  <meta property="og:title" content="BABcaythue.com — Cày Thuê Blox Fruits Uy Tín & Tốc Độ" />
+  <meta property="og:description" content="Cày thuê Blox Fruits chuyên nghiệp: Level, Race V4, Draco, Leviathan, Melee, Awakening & Bounty. Theo dõi đơn hàng & hỗ trợ 24/7." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://BABcaythue.com" />
+  <style>
+    :root {
+      --bg-dark: #060a07;
+      --neon: #59ff45;
+      --neon-dim: rgba(89, 255, 69, 0.16);
+      --neon-glow: rgba(89, 255, 69, 0.35);
+      --card-bg: rgba(11, 19, 13, 0.9);
+      --card-inner: rgba(16, 28, 19, 0.88);
+      --text-main: #f2fff1;
+      --text-muted: #9ab598;
+      --danger: #ff6b6b;
+      --gold: #ffd166;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(89, 255, 69, 0.15), transparent 42%),
+        radial-gradient(circle at 82% 88%, rgba(89, 255, 69, 0.12), transparent 42%),
+        radial-gradient(rgba(89, 255, 69, 0.2) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px 14px 40px;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { box-shadow: 0 0 14px rgba(89, 255, 69, 0.22), inset 0 0 8px rgba(89, 255, 69, 0.08); }
+      50% { box-shadow: 0 0 26px rgba(89, 255, 69, 0.48), inset 0 0 14px rgba(89, 255, 69, 0.18); }
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.55; }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      background: var(--card-bg);
+      border: 1.5px solid var(--neon);
+      border-radius: 22px;
+      padding: 24px 20px 20px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      animation: twinkle 3.6s infinite ease-in-out;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--neon);
+      background: var(--neon-dim);
+      border: 1px solid rgba(89, 255, 69, 0.4);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--neon);
+      animation: pulseDot 1.6s infinite ease-in-out;
+    }
+
+    .avatar {
+      width: 94px;
+      height: 94px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      border: 2.5px solid var(--neon);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0c2610, #1c5721);
+      font-weight: 900;
+      font-size: 1.75rem;
+      letter-spacing: 1px;
+      color: var(--neon);
+      overflow: hidden;
+      box-shadow: 0 0 18px var(--neon-glow);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .stat-box {
+      background: var(--card-inner);
+      border: 1px solid rgba(89, 255, 69, 0.25);
+      border-radius: 12px;
+      padding: 10px 6px;
+    }
+
+    .stat-box .num {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--neon);
+    }
+
+    .stat-box .lbl {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .notice-bar {
+      background: rgba(255, 209, 102, 0.08);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      color: #ffe39e;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      padding: 9px 12px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+      text-align: left;
+    }
+
+    .section-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--text-muted);
+      text-align: left;
+      margin: 14px 0 8px 2px;
+      font-weight: 700;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .link {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 15px;
+      border-radius: 13px;
+      border: 1px solid rgba(89, 255, 69, 0.48);
+      background: var(--card-inner);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+      text-align: left;
+    }
+
+    .link:hover, .link:focus-visible {
+      background: rgba(89, 255, 69, 0.15);
+      border-color: var(--neon);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(89, 255, 69, 0.26);
+      outline: none;
+    }
+
+    .link .left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .link .sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .tag {
+      font-size: 0.74rem;
+      color: #061206;
+      background: var(--neon);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 800;
+      white-space: nowrap;
+      margin-left: 10px;
+    }
+
+    .tag.gold {
+      background: var(--gold);
+    }
+
+    .quick-copy {
+      display: flex;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .btn-outline {
+      flex: 1;
+      padding: 10px 8px;
+      border-radius: 10px;
+      border: 1px solid rgba(89, 255, 69, 0.4);
+      background: transparent;
+      color: var(--text-main);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      background: rgba(89, 255, 69, 0.14);
+    }
+
+    .footer {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(89, 255, 69, 0.16);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Dialogs */
+    dialog {
+      margin: auto;
+      width: min(94vw, 470px);
+      max-height: 88vh;
+      overflow-y: auto;
+      background: #0c150e;
+      color: var(--text-main);
+      border: 1.5px solid var(--neon);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 0 32px rgba(89, 255, 69, 0.36);
+      text-align: left;
+    }
+
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.76);
+      backdrop-filter: blur(4px);
+    }
+
+    .dialog-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      border-bottom: 1px solid rgba(89, 255, 69, 0.25);
+      padding-bottom: 10px;
+    }
+
+    .dialog-header h2 {
+      font-size: 1.12rem;
+      color: var(--neon);
+    }
+
+    .close-btn {
+      background: transparent;
+      border: 1px solid rgba(89, 255, 69, 0.45);
+      color: var(--text-main);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+
+    .close-btn:hover {
+      background: rgba(89, 255, 69, 0.18);
+    }
+
+    .filter-input {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(89, 255, 69, 0.4);
+      background: #070d08;
+      color: var(--text-main);
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+      outline: none;
+    }
+
+    .filter-input:focus {
+      border-color: var(--neon);
+    }
+
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 14px;
+      font-size: 0.86rem;
+    }
+
+    .price-table th, .price-table td {
+      padding: 9px 6px;
+      text-align: left;
+      border-bottom: 1px solid rgba(89, 255, 69, 0.14);
+      vertical-align: top;
+    }
+
+    .price-table th {
+      color: var(--neon);
+      font-weight: 700;
+    }
+
+    .price-table td:last-child, .price-table th:last-child {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 600;
+      color: #d6ffd1;
+    }
+
+    .note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
+    .faq-item {
+      border: 1px solid rgba(89, 255, 69, 0.22);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 9px;
+      background: rgba(20, 34, 22, 0.65);
+    }
+
+    .faq-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .faq-item p {
+      margin-top: 7px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    .form-group select,
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid rgba(89, 255, 69, 0.38);
+      background: #070d08;
+      color: var(--text-main);
+      font-size: 0.88rem;
+      font-family: inherit;
+      outline: none;
+    }
+
+    .form-group select:focus,
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--neon);
+    }
+
+    .preview-box {
+      background: #070d08;
+      border: 1px dashed rgba(89, 255, 69, 0.45);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.82rem;
+      color: #d7ffd2;
+      white-space: pre-wrap;
+      line-height: 1.45;
+      margin-bottom: 12px;
+      min-height: 70px;
+    }
+
+    .action-btn {
+      width: 100%;
+      padding: 11px;
+      border-radius: 10px;
+      border: none;
+      background: var(--neon);
+      color: #061206;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+
+    .action-btn:hover {
+      opacity: 0.9;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--neon);
+      color: #051105;
+      font-weight: 800;
+      font-size: 0.86rem;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 6px 22px rgba(89, 255, 69, 0.45);
+      opacity: 0;
+      transition: all 0.25s ease;
+      z-index: 9999;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="status-pill">
+      <span class="status-dot"></span>
+      Đang nhận đơn 24/7 • Xử lý nhanh
+    </div>
+
+    <div class="avatar" aria-label="BABcaythue Logo">
+      <!-- Nếu có ảnh riêng, thay <span>BAB</span> bằng <img src="avatar.webp" alt="BABcaythue"> -->
+      <span>BAB</span>
+    </div>
+
+    <h1>BABcaythue.com</h1>
+    <p class="subtitle">
+      Dịch vụ cày thuê <strong>Blox Fruits</strong> uy tín, bảo mật & tốc độ.<br />
+      Level • Beli / Fragments • Race V4 • Draco • Leviathan • Melee • Bounty.
+    </p>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="num">24/7</div>
+        <div class="lbl">Hỗ trợ đơn</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">100%</div>
+        <div class="lbl">Bảo mật acc</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">Nhanh</div>
+        <div class="lbl">Báo tiến độ</div>
+      </div>
+    </div>
+
+    <div class="notice-bar">
+      ⚠️ <strong>Lưu ý:</strong> Trong lúc shop đang cày, vui lòng không đăng nhập đè lên tài khoản. Nên giữ email/SĐT chính chủ để đảm bảo an toàn tuyệt đối.
+    </div>
+
+    <div class="section-title">Danh mục dịch vụ</div>
+    <div class="links">
+      <button type="button" class="link" data-open="dialog-price">
+        <div class="left">
+          <span>📋 Bảng giá & Danh sách dịch vụ</span>
+          <span class="sub">Có ô tìm kiếm nhanh từng gói cày</span>
+        </div>
+        <span class="tag">Xem</span>
+      </button>
+
+      <button type="button" class="link" data-open="dialog-v4">
+        <div class="left">
+          <span>⚡ Race V4 • Draco • Leviathan</span>
+          <span class="sub">Full Gear, chạy sự kiện & săn tim</span>
+        </div>
+        <span class="tag gold">Hot</span>
+      </button>
+
+      <button type="button" class="link" data-open="dialog-weapon">
+        <div class="left">
+          <span>🗡️ Melee • Weapon • Awakening</span>
+          <span class="sub">Mở khóa võ, vũ khí hiếm & thức tỉnh trái</span>
+        </div>
+        <span class="tag">Chi tiết</span>
+      </button>
+    </div>
+
+    <div class="section-title">Đặt đơn & Hỗ trợ</div>
+    <div class="links">
+      <button type="button" class="link" data-open="dialog-builder">
+        <div class="left">
+          <span>📝 Tạo nhanh tin nhắn đặt đơn</span>
+          <span class="sub">Chọn dịch vụ → copy mẫu gửi shop</span>
+        </div>
+        <span class="tag">Tiện lợi</span>
+      </button>
+
+      <button type="button" class="link" data-open="dialog-faq">
+        <div class="left">
+          <span>❓ Hỏi đáp & Cam kết bảo mật</span>
+          <span class="sub">Giải đáp thắc mắc trước khi thuê</span>
+        </div>
+        <span class="tag">FAQ</span>
+      </button>
+    </div>
+
+    <div class="quick-copy">
+      <button type="button" class="btn-outline" id="copy-domain-btn">🔗 Copy link shop</button>
+      <button type="button" class="btn-outline" data-open="dialog-order">💬 Cách liên hệ</button>
+    </div>
+
+    <div class="footer">
+      © 2026 <strong>BABcaythue.com</strong> • Blox Fruits Boosting Service<br />
+      Mọi giao dịch đều được xác nhận rõ ràng trước khi thực hiện.
+    </div>
+  </main>
+
+  <!-- Dialog 1: Bảng giá tổng hợp + Tìm kiếm -->
+  <dialog id="dialog-price">
+    <div class="dialog-header">
+      <h2>Bảng giá dịch vụ</h2>
+      <button type="button" class="close-btn" data-close aria-label="Đóng">×</button>
+    </div>
+    <input type="text" class="filter-input" id="service-search" placeholder="Tìm nhanh: level, beli, v4, draco, leviathan, bounty..." />
+    <table class="price-table" id="price-table">
+      <thead>
+        <tr>
+          <th>Dịch vụ</th>
+          <th>Giá / Ghi chú</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cày Level (theo mốc)</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Farm Beli</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Farm Fragments</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Up Race V4 (Trial / Full Gear)</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Run Draco</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Run Leviathan</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Mở khóa Melee & cày Mastery</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Săn Weapon hiếm / nâng cấp</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Fruit Awakening (full chiêu)</td>
+          <td>Liên hệ</td>
+        </tr>
+        <tr>
+          <td>Cày Bounty (Hải tặc / Hải quân)</td>
+          <td>Liên hệ</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Giá thực tế phụ thuộc mốc hiện tại, trái/vũ khí đang có và yêu cầu tốc độ. Nhấn nút bên dưới để tạo mẫu đặt đơn báo giá nhanh.</p>
+    <button type="button" class="action-btn" data-open="dialog-builder">Tạo mẫu đặt đơn ngay</button>
+  </dialog>
+
+  <!-- Dialog 2: Race V4, Draco & Leviathan -->
+  <dialog id="dialog-v4">
+    <div class="dialog-header">
+      <h2>Race V4 • Draco • Leviathan</h2>
+      <button type="button" class="close-btn" data-close aria-label="Đóng">×</button>
+    </div>
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>Gói</th>
+          <th>Nội dung thực hiện</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Up Race V4</td>
+          <td>Hỗ trợ Trial & Full Gear</td>
+        </tr>
+        <tr>
+          <td>Run Draco</td>
+          <td>Đi sự kiện & hoàn tất yêu cầu</td>
+        </tr>
+        <tr>
+          <td>Run Leviathan</td>
+          <td>Đi team săn Leviathan / lấy tim</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">
+      <strong>Cần cung cấp trước:</strong> Tộc hiện tại, số Gear đã mở, có sẵn mirror/vật phẩm điều kiện hay chưa và khung giờ rảnh.
+    </p>
+    <button type="button" class="action-btn" data-close>Đóng</button>
+  </dialog>
+
+  <!-- Dialog 3: Melee, Weapon & Awakening -->
+  <dialog id="dialog-weapon">
+    <div class="dialog-header">
+      <h2>Melee • Weapon • Awakening</h2>
+      <button type="button" class="close-btn" data-close aria-label="Đóng">×</button>
+    </div>
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>Hạng mục</th>
+          <th>Mô tả</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Melee</td>
+          <td>Mở võ đời cao & cày Mastery</td>
+        </tr>
+        <tr>
+          <td>Weapon</td>
+          <td>Săn kiếm/súng hiếm & nâng cấp</td>
+        </tr>
+        <tr>
+          <td>Fruit Awakening</td>
+          <td>Đi Raid & thức tỉnh full chiêu</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">Shop cam kết không tự ý ăn trái hoặc tiêu hao nguyên liệu ngoài danh sách bạn đã xác nhận.</p>
+    <button type="button" class="action-btn" data-close>Đóng</button>
+  </dialog>
+
+  <!-- Dialog 4: Tạo nhanh mẫu đặt đơn -->
+  <dialog id="dialog-builder">
+    <div class="dialog-header">
+      <h2>Tạo nhanh mẫu đặt đơn</h2>
+      <button type="button" class="close-btn" data-close aria-label="Đóng">×</button>
+    </div>
+    <div class="form-group">
+      <label for="order-service">Chọn dịch vụ</label>
+      <select id="order-service">
+        <option value="Cày Level">Cày Level</option>
+        <option value="Farm Beli / Fragments">Farm Beli / Fragments</option>
+        <option value="Up Race V4">Up Race V4</option>
+        <option value="Run Draco">Run Draco</option>
+        <option value="Run Leviathan">Run Leviathan</option>
+        <option value="Mở khóa Melee / Mastery">Mở khóa Melee / Mastery</option>
+        <option value="Săn Weapon hiếm">Săn Weapon hiếm</option>
+        <option value="Fruit Awakening">Fruit Awakening</option>
+        <option value="Cày Bounty">Cày Bounty</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="order-status">Thông tin acc hiện tại (Level / Tộc / Trái)</label>
+      <input type="text" id="order-status" placeholder="VD: Lv 2000, Tộc Human V3, đang dùng Buddha" />
+    </div>
+    <div class="form-group">
+      <label for="order-note">Yêu cầu thêm</label>
+      <textarea id="order-note" rows="2" placeholder="VD: Cần làm xong trong tối nay, giữ nguyên trái trong kho..."></textarea>
+    </div>
+    <div class="preview-box" id="order-preview"></div>
+    <button type="button" class="action-btn" id="copy-order-btn">📋 Copy tin nhắn đặt đơn</button>
+  </dialog>
+
+  <!-- Dialog 5: FAQ & Bảo mật -->
+  <dialog id="dialog-faq">
+    <div class="dialog-header">
+      <h2>Hỏi đáp & Bảo mật</h2>
+      <button type="button" class="close-btn" data-close aria-label="Đóng">×</button>
+    </div>
+    <details class="faq-item" open>
+      <summary>Gửi tài khoản có an toàn không?</summary>
+      <p>Bạn nên gắn email/SĐT chính chủ trước khi giao dịch. Shop chỉ đăng nhập để cày đúng hạng mục đã chốt và không đổi thông tin bảo mật.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Bao lâu thì xong đơn?</summary>
+      <p>Tùy dịch vụ (Level, V4, Leviathan, Bounty...). Shop sẽ báo thời gian dự kiến rõ ràng trước khi bắt đầu và cập nhật tiến độ.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Đang cày có được vào game kiểm tra không?</summary>
+      <p>Vui lòng nhắn shop trước khi vào để tránh bị ngắt kết nối làm chậm tiến độ cày.</p>
+    </details>
+    <button type="button" class="action-btn" data-close>Đã hiểu</button>
+  </dialog>
+
+  <!-- Dialog 6: Cách liên hệ -->
+  <dialog id="dialog-order">
+    <div class="dialog-header">
+      <h2>Cách đặt đơn & Liên hệ</h2>
+      <button type="button" class="close-btn" data-close aria-label="Đóng">×</button>
+    </div>
+    <p class="note">
+      <strong>Bước 1:</strong> Dùng mục <em>Tạo nhanh tin nhắn đặt đơn</em> để chọn dịch vụ.<br />
+      <strong>Bước 2:</strong> Gửi tin nhắn đã copy qua kênh liên hệ chính của BABcaythue (Zalo / Facebook / TikTok / Discord).<br />
+      <strong>Bước 3:</strong> Chốt giá, thời gian hoàn thành và nhận thông báo ngay khi xong đơn.
+    </p>
+    <button type="button" class="action-btn" data-close>Đóng</button>
+  </dialog>
+
+  <div class="toast" id="toast">Đã sao chép!</div>
+
+  <script>
+    const toast = document.getElementById("toast");
+    let toastTimer;
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
+    }
+
+    async function copyText(text, successMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+      } catch {
+        const temp = document.createElement("textarea");
+        temp.value = text;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand("copy");
+        document.body.removeChild(temp);
+        showToast(successMsg);
+      }
+    }
+
+    // Open / close dialogs
+    document.querySelectorAll("[data-open]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-open");
+        const target = document.getElementById(targetId);
+        // Đóng dialog hiện tại nếu đang mở
+        const currentDialog = btn.closest("dialog");
+        if (currentDialog && currentDialog !== target) {
+          currentDialog.close();
+        }
+        if (target && typeof target.showModal === "function") {
+          target.showModal();
+        }
+      });
+    });
+
+    document.querySelectorAll("[data-close]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const dialog = btn.closest("dialog");
+        if (dialog) dialog.close();
+      });
+    });
+
+    document.querySelectorAll("dialog").forEach((dialog) => {
+      dialog.addEventListener("click", (event) => {
+        const rect = dialog.getBoundingClientRect();
+        const inside =
+          rect.top <= event.clientY &&
+          event.clientY <= rect.top + rect.height &&
+          rect.left <= event.clientX &&
+          event.clientX <= rect.left + rect.width;
+        if (!inside) dialog.close();
+      });
+    });
+
+    // Search filter in price table
+    const searchInput = document.getElementById("service-search");
+    const priceRows = document.querySelectorAll("#price-table tbody tr");
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.trim().toLowerCase();
+      priceRows.forEach((row) => {
+        row.style.display = row.textContent.toLowerCase().includes(q) ? "" : "none";
+      });
+    });
+
+    // Order message builder
+    const orderService = document.getElementById("order-service");
+    const orderStatus = document.getElementById("order-status");
+    const orderNote = document.getElementById("order-note");
+    const orderPreview = document.getElementById("order-preview");
+
+    function updateOrderPreview() {
+      const srv = orderService.value;
+      const st = orderStatus.value.trim() || "(Chưa nhập)";
+      const nt = orderNote.value.trim() || "Không có";
+      orderPreview.textContent =
+        `[ĐẶT ĐƠN BABcaythue.com]\n` +
+        `• Dịch vụ: ${srv}\n` +
+        `• Thông số acc: ${st}\n` +
+        `• Ghi chú: ${nt}\n` +
+        `Shop báo giá và thời gian giúp mình nhé!`;
+    }
+
+    orderService.addEventListener("change", updateOrderPreview);
+    orderStatus.addEventListener("input", updateOrderPreview);
+    orderNote.addEventListener("input", updateOrderPreview);
+    updateOrderPreview();
+
+    document.getElementById("copy-order-btn").addEventListener("click", () => {
+      copyText(orderPreview.textContent, "Đã copy mẫu đặt đơn!");
+    });
+
+    document.getElementById("copy-domain-btn").addEventListener("click", () => {
+      copyText("https://BABcaythue.com", "Đã copy link shop!");
+    });
+  </script>
+</body>
+</html>
